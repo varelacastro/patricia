@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fashion Moda Pb| Tienda de Ropa</title>
+
+    <!-- CSS -->
+    <style>
+        *{
+            margin:0; padding:0; box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{ background:#fafafa; }
+
+        header{
+            background:#111;
+            padding:15px 30px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        header h2{ color:white; }
+
+        nav a{
+            color:white;
+            margin-left:20px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        nav a:hover{ color:#ff4081; }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:40px;
+        }
+
+        .hero-text{ max-width:50%; }
+
+        .hero-text h1{
+            font-size:48px;
+            color:#111;
+            margin-bottom:10px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            margin-bottom:15px;
+        }
+
+        .btn{
+            padding:12px 25px;
+            background:#ff4081;
+            border:none;
+            color:white;
+            cursor:pointer;
+        }
+
+        .btn:hover{ background:#e73370; }
+
+        .hero img{
+            width:350px;
+            border-radius:10px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns: repeat(3,1fr);
+            gap:25px;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        /* Formularios */
+        input, textarea{
+            width:250px;
+            padding:10px;
+            margin-bottom:10px;
+            border:1px solid #aaa;
+            border-radius:6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Fashion Moda Pb</h2>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!--inicio -->
+<section class="hero" id="inicio">
+    <div class="hero-text">
+        <h1>La Moda que Te Define</h1>
+        <p>Tu tienda favorita con ropa moderna, cómoda y elegante.</p>
+        <a href="#productos"><button class="btn">Ver Productos</button></a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+</section>
+
+<!--productos -->
+<h1 style="text-align:center; margin-top:40px;" id="productos">Productos</h1>
+<section class="grid">
+    <div class="card">
+        <img src="vestido.jpg">
+        <h3>Vestido Rojo</h3>
+        <p>$450 MXN</p>
+    </div>
+
+    <div class="card">
+        <img src="sudadera.jpg">
+        <h3>Sudadera Casual</h3>
+        <p>$299 </p>
+    </div>
+
+    <div class="card">
+        <img src="conjunto.jpg">
+        <h3>Conjunto Clarp</h3>
+        <p>$520 </p>
+    </div>
+</section>
+
+<!-- ofertas -->
+<h1 style="text-align:center; margin-top:40px;" id="ofertas">Ofertas</h1>
+<section class="grid">
+    <div class="card">
+        <img src="falda.jpg">
+        <h3>Falda Negra</h3>
+        <p><b>Antes $350</b> — Ahora $250</p>
+    </div>
+
+    <div class="card">
+        <img src="playera.jpg">
+        <h3>Playera </h3>
+        <p><b>Antes $280</b> — Ahora $180</p>
+    </div>
+      <div class="card">
+        <img src="chamara.jpg">
+        <h3>Chamarra Hombre </h3>
+        <p><b>Antes $850</b> — Ahora $650</p>
+    </div>
+</section>
+
+<!-- nosotros -->
+<section class="hero" id="nosotros">
+    <div class="hero-text">
+        <h1>Sobre Nosotros</h1>
+        <p>Somos una tienda dedicada a ofrecer moda actual, accesible y de calidad para todos.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f">
+</section>
+
+<!-- CONTACTO -->
+<section class="hero" id="contacto">
+    <div class="hero-text">
+        <h1>Contáctanos</h1>
+        <p>Escríbenos y te responderemos lo más rápido posible.</p>
+
+        <form onsubmit="enviarFormulario(); return false;">
+            <input type="text" placeholder="Tu nombre" required><br>
+            <input type="email" placeholder="Tu correo" required><br>
+            <textarea placeholder="Mensaje"></textarea><br>
+            <button class="btn">Enviar</button>
+        </form>
+    </div>
+
+    <img src="ini.jpg">
+</section>
+
+<footer>
+    © 2025 Fashion Moda - Todos los derechos reservados
+</footer>
+
+<!-- ======== JS COMPLETO ======== -->
+<script>
+function enviarFormulario(){
+    alert("¡se agrego a tu compra!"); 
+}
+</script>
+
+</body>
+</html>
